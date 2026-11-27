@@ -1,0 +1,52 @@
+/* Gobble Run — page chrome around the canvas. The game itself draws everything
+   on the canvas; this file only centres it on a warm autumn backdrop. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #2b1a10;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+}
+
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+}
+
+#game {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #f7c873;
+  border: 4px solid #7a4a21;
+  border-radius: 10px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.55);
+  image-rendering: auto;
+  cursor: pointer;
+  touch-action: none;
+  outline: none;
+}
+
+#game:focus-visible {
+  border-color: #ffd94a;
+}
+
+#hint {
+  margin: 0;
+  color: #e8c99a;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
